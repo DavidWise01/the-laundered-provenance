@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1864
+slug  : the-laundered-provenance
+seal  : b5be3864e621792280fbc2e1deda462e01014000af8708ac3029cd21599eb176
+prev  : 440f2d442d44a4afbd41be84114c493b71819bea79905a02fedf6b9152b0d666
+link  : 916097be470504385a0b9987710f9d6819132e16e822596f80e041db10e86c31
+head  : 2d8d7d8d1998f4e23d502bc33c819279c4fbb204193c8ef08dec35e9df028ca0
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
